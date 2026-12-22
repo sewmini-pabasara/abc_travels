@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "199555188671",
+    "project_id": "abc-travels-b7b75",
+    "storage_bucket": "abc-travels-b7b75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199555188671:android:035a8f6e98f9454811430a",
+        "android_client_info": {
+          "package_name": "com.abctravels.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAYs_vg961POaExaVXkbSM8l98ymOp6cw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199555188671:android:f2db403b99454ae311430a",
+        "android_client_info": {
+          "package_name": "com.example.abc_travels"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAYs_vg961POaExaVXkbSM8l98ymOp6cw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
